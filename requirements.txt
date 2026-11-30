@@ -1,12 +1,22 @@
 # Libraries imported by the training and prediction notebooks
 numpy
 pandas
+scipy
 scikit-learn>=1.2
 imbalanced-learn
 matplotlib
 ipython
 joblib
 
+# Neural networks: needed for the training notebook and for
+# predictions with bundles 09 and 10 (includes Keras)
+tensorflow
+
 # Local notebook interface and Python kernel
 jupyterlab
 ipykernel
+
+# The prediction notebook only loads a bundle if the installed versions
+# exactly match those recorded at export. To reproduce them, pin the
+# packages above to the versions printed by:
+#   python -c "import joblib; v = joblib.load('exported_models/10_l1_lr_hybrid_ann_undersampling.joblib')['package_versions']; print('\n'.join(f'{k}=={x}' for k, x in v.items()))"

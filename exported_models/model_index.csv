@@ -1,14 +1,11 @@
-Model,File,Threshold,Fit action,Features
-Majority Classifier,exported_models/01_majority_classifier.joblib,model default,Fitted a copy on the training split,95
-Logistic Regression,exported_models/02_logistic_regression.joblib,model default,Fitted a copy on the training split,95
-Shallow Decision Tree,exported_models/03_shallow_decision_tree.joblib,model default,Fitted a copy on the training split,95
-Tuned Logistic Regression,exported_models/04_tuned_logistic_regression.joblib,model default,Preserved existing fitted model,95
-Tuned Decision Tree,exported_models/05_tuned_decision_tree.joblib,model default,Preserved existing fitted model,95
-Tuned Decision Tree - No Treatment,exported_models/06_tuned_decision_tree_no_treatment.joblib,model default,Fitted a copy on the training split,95
-Tuned Decision Tree - Undersampling,exported_models/07_tuned_decision_tree_undersampling.joblib,model default,Fitted a copy on the training split,95
-Tuned Decision Tree - Oversampling,exported_models/08_tuned_decision_tree_oversampling.joblib,model default,Fitted a copy on the training split,95
-Tuned Decision Tree - SMOTE,exported_models/09_tuned_decision_tree_smote.joblib,model default,Fitted a copy on the training split,95
-Tuned Decision Tree - Class Weighting,exported_models/10_tuned_decision_tree_class_weighting.joblib,model default,Fitted a copy on the training split,95
-Cost-Sensitive Decision Tree,exported_models/11_cost_sensitive_decision_tree.joblib,model default,Preserved existing fitted model,95
-AdaBoost - Undersampling,exported_models/12_adaboost_undersampling.joblib,model default,Fitted a copy on the training split,95
-Gradient Boosting - Undersampling,exported_models/13_gradient_boosting_undersampling.joblib,model default,Fitted a copy on the training split,95
+Model,File,Threshold,Fit action,Features,Keras file,Network inputs
+Majority Classifier,exported_models/01_majority_classifier.joblib,model default,Fitted a copy on the training split,95,,
+Logistic Regression,exported_models/02_logistic_regression.joblib,model default,Fitted a copy on the training split,95,,
+Tuned Logistic Regression,exported_models/03_tuned_logistic_regression.joblib,model default,Preserved existing fitted model,95,,
+Tuned Decision Tree,exported_models/04_tuned_decision_tree.joblib,model default,Preserved existing fitted model,95,,
+AdaBoost - Undersampling,exported_models/05_adaboost_undersampling.joblib,0.48000000000000004,Preserved existing fitted model,95,,
+Gradient Boosting - Undersampling,exported_models/06_gradient_boosting_undersampling.joblib,model default,Fitted a copy on the training split,95,,
+Cost-Sensitive Decision Tree - Lender,exported_models/07_cost_sensitive_decision_tree_lender.joblib,0.52,Preserved existing fitted model,95,,
+L1 Logistic Regression - Undersampling,exported_models/08_l1_logistic_regression_undersampling.joblib,model default,Preserved existing fitted model,95,,
+ANN - Undersampling,exported_models/09_ann_undersampling.joblib,0.33,Fitted once on the training split,95,09_ann_undersampling.keras,95.0
+L1-LR Hybrid ANN - Undersampling,exported_models/10_l1_lr_hybrid_ann_undersampling.joblib,0.36,Fitted once on the training split,95,10_l1_lr_hybrid_ann_undersampling.keras,22.0
